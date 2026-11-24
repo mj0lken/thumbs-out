@@ -146,7 +146,7 @@ public struct LatestRelease: Sendable, Equatable, Decodable {
 /// When to look for a newer release, whether one is newer than what's running, and the pure
 /// checks behind in-app self-updates.
 public enum UpdateCheck {
-    public static let interval: TimeInterval = 30 * 60
+    public static let interval: TimeInterval = 12 * 3600
 
     public static func isDue(lastCheck: Date?, now: Date, interval: TimeInterval = interval) -> Bool {
         guard let lastCheck, lastCheck <= now else { return true }

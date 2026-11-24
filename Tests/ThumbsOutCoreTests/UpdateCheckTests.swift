@@ -38,9 +38,9 @@ struct UpdateCheckTests {
         #expect(UpdateCheck.isDue(lastCheck: nil, now: now))
     }
 
-    @Test("then every 30 minutes")
+    @Test("then every 12 hours")
     func periodic() {
-        #expect(!UpdateCheck.isDue(lastCheck: now.addingTimeInterval(-600), now: now))
+        #expect(!UpdateCheck.isDue(lastCheck: now.addingTimeInterval(-(UpdateCheck.interval - 1)), now: now))
         #expect(UpdateCheck.isDue(lastCheck: now.addingTimeInterval(-UpdateCheck.interval), now: now))
     }
 

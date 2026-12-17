@@ -39,7 +39,7 @@ struct UpdatesSection: View {
             } header: {
                 Text("Updates")
             } footer: {
-                Text("thumbs-out checks GitHub every 30 minutes and on wake. Nothing is downloaded or installed until you click Update. Homebrew users can update in-app or with \(UpdateChecker.homebrewCommand).")
+                Text("thumbs-out checks GitHub every 12 hours. Nothing is downloaded or installed until you click Update. Homebrew users can update in-app or with \(UpdateChecker.homebrewCommand).")
                     .foregroundStyle(.secondary)
             }
         }

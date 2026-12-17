@@ -169,7 +169,7 @@ about two poll intervals (the Mac slept anyway) aren't counted. Daily totals are
 
 ## Updates
 
-Every 30 minutes (and on wake) thumbs-out asks GitHub's API for the latest release using conditional
+Every 12 hours thumbs-out asks GitHub's API for the latest release using conditional
 `ETag` requests (anonymous requests to `api.github.com`; nothing about you or your Mac is sent).
 When there's a newer version, a banner appears at the top of the menu panel (and in Settings ›
 **Updates**):

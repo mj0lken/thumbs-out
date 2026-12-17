@@ -4,7 +4,7 @@ import Observation
 import os
 import ThumbsOutCore
 
-/// Checks GitHub every 30 minutes (and on wake) using conditional ETag requests. Any writable
+/// Checks GitHub every 12 hours (re-evaluated on wake) using conditional ETag requests. Any writable
 /// `.app` bundle (including Homebrew installs paired with `auto_updates true`) can download,
 /// verify, and install in place via `installer`.
 @MainActor
